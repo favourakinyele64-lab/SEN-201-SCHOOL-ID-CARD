@@ -110,9 +110,9 @@ python student_id_system.py
 Enter your choice (1-4): 1
 
 --- Register Student ---
-Enter Full Name: Ben Daniel
-Enter Matric Number: CU12345
-Enter Department: Computer Science
+Enter Full Name:AKINYELE FAVOUR OLUWAFEMI
+Enter Matric Number: 25/16205
+Enter Department: CYBER SECURITY
 Enter Level: 200
 Student Registered Successfully!
 ```
